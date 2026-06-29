@@ -1,0 +1,528 @@
+{
+  "difficulty_fixed": [
+    {
+      "difficulty": "easy",
+      "lip_top": 0.26,
+      "gap_half": 0.18,
+      "label_counts": {
+        "cavity": 19196,
+        "deep": 8016,
+        "hidden": 520
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.4369660345905397,
+          "deep": 0.27719560878243515,
+          "hidden": 0.3192307692307692
+        },
+        "slide": {
+          "cavity": 0.8505938737236924,
+          "deep": 0.7974051896207585,
+          "hidden": 0.6557692307692308
+        },
+        "smoothed": {
+          "cavity": 0.8318399666597208,
+          "deep": 0.7594810379241517,
+          "hidden": 0.6346153846153846
+        },
+        "trot": {
+          "cavity": 0.8486142946447176,
+          "deep": 0.7989021956087824,
+          "hidden": 0.6557692307692308
+        }
+      },
+      "observed_deep_count": {
+        "static": 2222,
+        "slide": 6392,
+        "smoothed": 6088,
+        "trot": 6404
+      },
+      "slide_margin": {
+        "cavity": -0.0019795790789748358,
+        "deep": 0.0014970059880239361,
+        "hidden": 0.0
+      },
+      "smoothed_delta": {
+        "cavity": 0.016774327984996784,
+        "deep": 0.039421157684630725,
+        "hidden": 0.02115384615384619
+      },
+      "recovery_gain": {
+        "cavity": 0.41164826005417793,
+        "deep": 0.5217065868263473,
+        "hidden": 0.33653846153846156
+      }
+    },
+    {
+      "difficulty": "default",
+      "lip_top": 0.3,
+      "gap_half": 0.13,
+      "label_counts": {
+        "cavity": 18756,
+        "deep": 8016,
+        "hidden": 520
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.36084452975047987,
+          "deep": 0.23265968063872255,
+          "hidden": 0.23846153846153847
+        },
+        "slide": {
+          "cavity": 0.7729259970142888,
+          "deep": 0.7725798403193613,
+          "hidden": 0.6519230769230769
+        },
+        "smoothed": {
+          "cavity": 0.7415760290040521,
+          "deep": 0.7234281437125748,
+          "hidden": 0.6288461538461538
+        },
+        "trot": {
+          "cavity": 0.7874280230326296,
+          "deep": 0.783807385229541,
+          "hidden": 0.6557692307692308
+        }
+      },
+      "observed_deep_count": {
+        "static": 1865,
+        "slide": 6193,
+        "smoothed": 5799,
+        "trot": 6283
+      },
+      "slide_margin": {
+        "cavity": 0.01450202601834083,
+        "deep": 0.011227544910179632,
+        "hidden": 0.0038461538461538325
+      },
+      "smoothed_delta": {
+        "cavity": 0.045851994028577536,
+        "deep": 0.060379241516966164,
+        "hidden": 0.02692307692307694
+      },
+      "recovery_gain": {
+        "cavity": 0.42658349328214973,
+        "deep": 0.5511477045908184,
+        "hidden": 0.41730769230769227
+      }
+    },
+    {
+      "difficulty": "hard",
+      "lip_top": 0.36,
+      "gap_half": 0.06,
+      "label_counts": {
+        "cavity": 18236,
+        "deep": 8016,
+        "hidden": 520
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.2033340644878263,
+          "deep": 0.11277445109780439,
+          "hidden": 0.05384615384615385
+        },
+        "slide": {
+          "cavity": 0.5709037069532792,
+          "deep": 0.5985528942115769,
+          "hidden": 0.36730769230769234
+        },
+        "smoothed": {
+          "cavity": 0.4932550998025883,
+          "deep": 0.47941616766467066,
+          "hidden": 0.2865384615384615
+        },
+        "trot": {
+          "cavity": 0.5877385391533231,
+          "deep": 0.6171407185628742,
+          "hidden": 0.3923076923076923
+        }
+      },
+      "observed_deep_count": {
+        "static": 904,
+        "slide": 4798,
+        "smoothed": 3843,
+        "trot": 4947
+      },
+      "slide_margin": {
+        "cavity": 0.016834832200043892,
+        "deep": 0.018587824351297355,
+        "hidden": 0.024999999999999967
+      },
+      "smoothed_delta": {
+        "cavity": 0.09448343935073478,
+        "deep": 0.13772455089820357,
+        "hidden": 0.10576923076923078
+      },
+      "recovery_gain": {
+        "cavity": 0.38440447466549676,
+        "deep": 0.5043662674650699,
+        "hidden": 0.3384615384615385
+      }
+    },
+    {
+      "difficulty": "very_hard",
+      "lip_top": 0.42,
+      "gap_half": 0.0,
+      "label_counts": {
+        "cavity": 17716,
+        "deep": 8016,
+        "hidden": 520
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.09099119440054189,
+          "deep": 0.0,
+          "hidden": 0.0
+        },
+        "slide": {
+          "cavity": 0.2479679385865884,
+          "deep": 0.156437125748503,
+          "hidden": 0.0
+        },
+        "smoothed": {
+          "cavity": 0.19462632648453376,
+          "deep": 0.10678642714570859,
+          "hidden": 0.0
+        },
+        "trot": {
+          "cavity": 0.2527658613682547,
+          "deep": 0.16042914171656686,
+          "hidden": 0.0
+        }
+      },
+      "observed_deep_count": {
+        "static": 0,
+        "slide": 1254,
+        "smoothed": 856,
+        "trot": 1286
+      },
+      "slide_margin": {
+        "cavity": 0.004797922781666297,
+        "deep": 0.003992015968063867,
+        "hidden": 0.0
+      },
+      "smoothed_delta": {
+        "cavity": 0.05813953488372092,
+        "deep": 0.05364271457085827,
+        "hidden": 0.0
+      },
+      "recovery_gain": {
+        "cavity": 0.1617746669677128,
+        "deep": 0.16042914171656686,
+        "hidden": 0.0
+      }
+    }
+  ],
+  "fov_sweep": [
+    {
+      "v_fov_deg": 40.0,
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.4689,
+          "deep": 0.28915094339622643,
+          "hidden": 0.6060606060606061
+        },
+        "slide": {
+          "cavity": 0.8865,
+          "deep": 0.8622641509433963,
+          "hidden": 0.7727272727272727
+        },
+        "smoothed": {
+          "cavity": 0.8672,
+          "deep": 0.8200471698113208,
+          "hidden": 0.7310606060606061
+        },
+        "trot": {
+          "cavity": 0.89415,
+          "deep": 0.8683962264150943,
+          "hidden": 0.7727272727272727
+        }
+      },
+      "observed_deep_count": {
+        "static": 2452,
+        "slide": 7312,
+        "smoothed": 6954,
+        "trot": 7364
+      },
+      "slide_margin": {
+        "cavity": 0.007650000000000046,
+        "deep": 0.006132075471698029,
+        "hidden": 0.0
+      },
+      "smoothed_delta": {
+        "cavity": 0.02695000000000003,
+        "deep": 0.04834905660377353,
+        "hidden": 0.04166666666666663
+      },
+      "recovery_gain": {
+        "cavity": 0.42525,
+        "deep": 0.5792452830188679,
+        "hidden": 0.16666666666666663
+      }
+    },
+    {
+      "v_fov_deg": 24.0,
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.4614,
+          "deep": 0.28915094339622643,
+          "hidden": 0.6060606060606061
+        },
+        "slide": {
+          "cavity": 0.8865,
+          "deep": 0.8622641509433963,
+          "hidden": 0.7727272727272727
+        },
+        "smoothed": {
+          "cavity": 0.8669,
+          "deep": 0.8200471698113208,
+          "hidden": 0.7310606060606061
+        },
+        "trot": {
+          "cavity": 0.894,
+          "deep": 0.8683962264150943,
+          "hidden": 0.7727272727272727
+        }
+      },
+      "observed_deep_count": {
+        "static": 2452,
+        "slide": 7312,
+        "smoothed": 6954,
+        "trot": 7364
+      },
+      "slide_margin": {
+        "cavity": 0.007500000000000062,
+        "deep": 0.006132075471698029,
+        "hidden": 0.0
+      },
+      "smoothed_delta": {
+        "cavity": 0.027100000000000013,
+        "deep": 0.04834905660377353,
+        "hidden": 0.04166666666666663
+      },
+      "recovery_gain": {
+        "cavity": 0.43260000000000004,
+        "deep": 0.5792452830188679,
+        "hidden": 0.16666666666666663
+      }
+    },
+    {
+      "v_fov_deg": 12.0,
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.36255,
+          "deep": 0.2775943396226415,
+          "hidden": 0.5681818181818182
+        },
+        "slide": {
+          "cavity": 0.8276,
+          "deep": 0.8594339622641509,
+          "hidden": 0.7727272727272727
+        },
+        "smoothed": {
+          "cavity": 0.7566,
+          "deep": 0.8004716981132075,
+          "hidden": 0.6931818181818182
+        },
+        "trot": {
+          "cavity": 0.88405,
+          "deep": 0.8619103773584905,
+          "hidden": 0.7727272727272727
+        }
+      },
+      "observed_deep_count": {
+        "static": 2354,
+        "slide": 7288,
+        "smoothed": 6788,
+        "trot": 7309
+      },
+      "slide_margin": {
+        "cavity": 0.05645,
+        "deep": 0.0024764150943396013,
+        "hidden": 0.0
+      },
+      "smoothed_delta": {
+        "cavity": 0.12744999999999995,
+        "deep": 0.06143867924528301,
+        "hidden": 0.07954545454545447
+      },
+      "recovery_gain": {
+        "cavity": 0.5215000000000001,
+        "deep": 0.584316037735849,
+        "hidden": 0.20454545454545447
+      }
+    },
+    {
+      "v_fov_deg": 6.0,
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.2143,
+          "deep": 0.19929245283018868,
+          "hidden": 0.3787878787878788
+        },
+        "slide": {
+          "cavity": 0.6423,
+          "deep": 0.7193396226415094,
+          "hidden": 0.6325757575757576
+        },
+        "smoothed": {
+          "cavity": 0.4622,
+          "deep": 0.5518867924528302,
+          "hidden": 0.4318181818181818
+        },
+        "trot": {
+          "cavity": 0.83705,
+          "deep": 0.8536556603773585,
+          "hidden": 0.7727272727272727
+        }
+      },
+      "observed_deep_count": {
+        "static": 1690,
+        "slide": 6100,
+        "smoothed": 4680,
+        "trot": 7239
+      },
+      "slide_margin": {
+        "cavity": 0.19474999999999998,
+        "deep": 0.1343160377358491,
+        "hidden": 0.14015151515151514
+      },
+      "smoothed_delta": {
+        "cavity": 0.37484999999999996,
+        "deep": 0.3017688679245283,
+        "hidden": 0.3409090909090909
+      },
+      "recovery_gain": {
+        "cavity": 0.6227499999999999,
+        "deep": 0.6543632075471698,
+        "hidden": 0.3939393939393939
+      }
+    },
+    {
+      "v_fov_deg": 3.0,
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.13695,
+          "deep": 0.13455188679245284,
+          "hidden": 0.22727272727272727
+        },
+        "slide": {
+          "cavity": 0.42845,
+          "deep": 0.49080188679245285,
+          "hidden": 0.42045454545454547
+        },
+        "smoothed": {
+          "cavity": 0.2795,
+          "deep": 0.35094339622641507,
+          "hidden": 0.25757575757575757
+        },
+        "trot": {
+          "cavity": 0.7646,
+          "deep": 0.8139150943396226,
+          "hidden": 0.7481060606060606
+        }
+      },
+      "observed_deep_count": {
+        "static": 1141,
+        "slide": 4162,
+        "smoothed": 2976,
+        "trot": 6902
+      },
+      "slide_margin": {
+        "cavity": 0.33614999999999995,
+        "deep": 0.32311320754716977,
+        "hidden": 0.3276515151515151
+      },
+      "smoothed_delta": {
+        "cavity": 0.4850999999999999,
+        "deep": 0.46297169811320754,
+        "hidden": 0.490530303030303
+      },
+      "recovery_gain": {
+        "cavity": 0.6276499999999999,
+        "deep": 0.6793632075471698,
+        "hidden": 0.5208333333333333
+      }
+    }
+  ],
+  "narrow": {
+    "v_fov_deg": 6.0,
+    "label_counts": {
+      "cavity": 20000,
+      "deep": 8480,
+      "hidden": 528
+    },
+    "coverage": {
+      "static": {
+        "cavity": 0.2143,
+        "deep": 0.19929245283018868,
+        "hidden": 0.3787878787878788
+      },
+      "slide": {
+        "cavity": 0.6423,
+        "deep": 0.7193396226415094,
+        "hidden": 0.6325757575757576
+      },
+      "smoothed": {
+        "cavity": 0.4622,
+        "deep": 0.5518867924528302,
+        "hidden": 0.4318181818181818
+      },
+      "trot": {
+        "cavity": 0.83705,
+        "deep": 0.8536556603773585,
+        "hidden": 0.7727272727272727
+      }
+    },
+    "observed_deep_count": {
+      "static": 1690,
+      "slide": 6100,
+      "smoothed": 4680,
+      "trot": 7239
+    },
+    "slide_margin": {
+      "cavity": 0.19474999999999998,
+      "deep": 0.1343160377358491,
+      "hidden": 0.14015151515151514
+    },
+    "smoothed_delta": {
+      "cavity": 0.37484999999999996,
+      "deep": 0.3017688679245283,
+      "hidden": 0.3409090909090909
+    },
+    "recovery_gain": {
+      "cavity": 0.6227499999999999,
+      "deep": 0.6543632075471698,
+      "hidden": 0.3939393939393939
+    }
+  },
+  "config": {
+    "voxel_size": 0.03,
+    "note": "trot & vertical_slide share frames, path, and bob; differ only in pitch/roll"
+  }
+}

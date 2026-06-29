@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>gait_perception</name>
+  <version>0.1.0</version>
+  <description>
+    Paper 1 perception pipeline -- gait-conditioned multi-view LiDAR visibility for
+    occluded shelf inspection on a Unitree Go2. Thin ROS2 Humble adapters around the
+    ROS-free `gait_visibility` research core. Targets ROS2 Humble (Hawksbill) on
+    Ubuntu 22.04, deploy target Jetson Orin NX.
+  </description>
+  <maintainer email="research@example.org">Gemma 4.0 Team</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- Pin to Humble: this package is only validated against the Humble LTS distro. -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>sensor_msgs_py</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <!-- Unitree messages (LowState/SportModeState) for the /high_state adapter.
+       Provided by unitreerobotics/unitree_ros2; optional in pure-sim runs where
+       Isaac already publishes the canonical separate streams. -->
+  <exec_depend condition="$UNITREE_MSGS == 1">unitree_go</exec_depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,16 @@
+# Convenience wrapper around the Dockerfile.
+#   docker compose build
+#   docker compose run --rm gait                       # interactive shell (ROS pre-sourced)
+#   docker compose run --rm gait python3 /opt/gait/tests/smoke_ros_nodes.py
+#   docker compose run --rm gait ros2 launch gait_perception pipeline.launch.py enable_metrics:=true
+#
+# For live development, uncomment the volume to mount your working copy over the
+# baked-in code, then rebuild colcon inside the container.
+services:
+  gait:
+    build: .
+    image: gait-paper1
+    stdin_open: true
+    tty: true
+    # volumes:
+    #   - ./:/opt/gait

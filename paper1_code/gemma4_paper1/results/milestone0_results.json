@@ -1,0 +1,371 @@
+{
+  "config": {
+    "voxel_size_m": 0.03,
+    "grid_dims": [
+      47,
+      40,
+      12
+    ],
+    "n_voxels": 22560,
+    "n_phase_bins": 8,
+    "n_scans": 40,
+    "gait_freq_hz": 1.6,
+    "lidar": {
+      "h_fov": 90.0,
+      "v_fov": 40.0,
+      "h_res": 1.0,
+      "v_res": 1.0,
+      "max_range": 3.0
+    },
+    "label_counts": {
+      "cavity": 18486,
+      "deep": 8016,
+      "hidden": 520
+    }
+  },
+  "metrics": {
+    "coverage": {
+      "static": 0.26052147571134915,
+      "trot": 0.7100508492913556,
+      "smoothed": 0.654549388726604
+    },
+    "deep_coverage": {
+      "static": 0.14508483033932135,
+      "trot": 0.7125748502994012,
+      "smoothed": 0.6324850299401198
+    },
+    "hidden_recall": {
+      "static": 0.07884615384615384,
+      "trot": 0.49615384615384617,
+      "smoothed": 0.4673076923076923
+    },
+    "occlusion_recovery_gain_cavity": 0.4495293735800065,
+    "occlusion_recovery_gain_deep": 0.5674900199600799,
+    "occlusion_recovery_gain_hidden": 0.4173076923076923,
+    "smoothed_control_delta_cavity": 0.05550146056475169,
+    "smoothed_control_delta_deep": 0.08008982035928136,
+    "smoothed_control_delta_hidden": 0.028846153846153855,
+    "phase_wise_marginal_gain_cavity": {
+      "n_region_voxels": 18486,
+      "n_active_bins": 8,
+      "union_fraction": 0.7100508492913556,
+      "leave_one_out": {
+        "0": {
+          "unique_voxels": 327,
+          "unique_fraction": 0.01768906199285946,
+          "bin_voxels": 7987,
+          "bin_fraction": 0.4320566915503624
+        },
+        "1": {
+          "unique_voxels": 187,
+          "unique_fraction": 0.010115763280320243,
+          "bin_voxels": 9782,
+          "bin_fraction": 0.529157200043276
+        },
+        "2": {
+          "unique_voxels": 48,
+          "unique_fraction": 0.002596559558584875,
+          "bin_voxels": 4824,
+          "bin_fraction": 0.2609542356377799
+        },
+        "3": {
+          "unique_voxels": 60,
+          "unique_fraction": 0.0032456994482310936,
+          "bin_voxels": 8765,
+          "bin_fraction": 0.47414259439575895
+        },
+        "4": {
+          "unique_voxels": 326,
+          "unique_fraction": 0.01763496700205561,
+          "bin_voxels": 5855,
+          "bin_fraction": 0.3167261711565509
+        },
+        "5": {
+          "unique_voxels": 92,
+          "unique_fraction": 0.004976739153954344,
+          "bin_voxels": 9427,
+          "bin_fraction": 0.5099534783079087
+        },
+        "6": {
+          "unique_voxels": 2,
+          "unique_fraction": 0.00010818998160770312,
+          "bin_voxels": 3812,
+          "bin_fraction": 0.20621010494428216
+        },
+        "7": {
+          "unique_voxels": 17,
+          "unique_fraction": 0.0009196148436654766,
+          "bin_voxels": 8452,
+          "bin_fraction": 0.4572108622741534
+        }
+      },
+      "greedy": [
+        {
+          "bin": 1,
+          "added_voxels": 9782,
+          "added_fraction": 0.529157200043276,
+          "cumulative_fraction": 0.529157200043276
+        },
+        {
+          "bin": 5,
+          "added_voxels": 634,
+          "added_fraction": 0.03429622416964189,
+          "cumulative_fraction": 0.5634534242129179
+        },
+        {
+          "bin": 3,
+          "added_voxels": 120,
+          "added_fraction": 0.006491398896462187,
+          "cumulative_fraction": 0.5699448231093801
+        },
+        {
+          "bin": 7,
+          "added_voxels": 127,
+          "added_fraction": 0.0068700638320891485,
+          "cumulative_fraction": 0.5768148869414692
+        },
+        {
+          "bin": 0,
+          "added_voxels": 1670,
+          "added_fraction": 0.09033863464243211,
+          "cumulative_fraction": 0.6671535215839013
+        },
+        {
+          "bin": 4,
+          "added_voxels": 733,
+          "added_fraction": 0.03965162825922319,
+          "cumulative_fraction": 0.7068051498431245
+        },
+        {
+          "bin": 2,
+          "added_voxels": 58,
+          "added_fraction": 0.0031375094666233907,
+          "cumulative_fraction": 0.7099426593097479
+        },
+        {
+          "bin": 6,
+          "added_voxels": 2,
+          "added_fraction": 0.00010818998160770312,
+          "cumulative_fraction": 0.7100508492913556
+        }
+      ]
+    },
+    "phase_wise_marginal_gain_deep": {
+      "n_region_voxels": 8016,
+      "n_active_bins": 8,
+      "union_fraction": 0.7125748502994012,
+      "leave_one_out": {
+        "0": {
+          "unique_voxels": 268,
+          "unique_fraction": 0.03343313373253493,
+          "bin_voxels": 2261,
+          "bin_fraction": 0.28206087824351295
+        },
+        "1": {
+          "unique_voxels": 148,
+          "unique_fraction": 0.018463073852295408,
+          "bin_voxels": 3549,
+          "bin_fraction": 0.44273952095808383
+        },
+        "2": {
+          "unique_voxels": 48,
+          "unique_fraction": 0.005988023952095809,
+          "bin_voxels": 1220,
+          "bin_fraction": 0.15219560878243513
+        },
+        "3": {
+          "unique_voxels": 50,
+          "unique_fraction": 0.0062375249500998,
+          "bin_voxels": 3218,
+          "bin_fraction": 0.40144710578842313
+        },
+        "4": {
+          "unique_voxels": 261,
+          "unique_fraction": 0.03255988023952096,
+          "bin_voxels": 1504,
+          "bin_fraction": 0.18762475049900199
+        },
+        "5": {
+          "unique_voxels": 50,
+          "unique_fraction": 0.0062375249500998,
+          "bin_voxels": 3163,
+          "bin_fraction": 0.39458582834331335
+        },
+        "6": {
+          "unique_voxels": 2,
+          "unique_fraction": 0.000249500998003992,
+          "bin_voxels": 741,
+          "bin_fraction": 0.09244011976047904
+        },
+        "7": {
+          "unique_voxels": 16,
+          "unique_fraction": 0.001996007984031936,
+          "bin_voxels": 2846,
+          "bin_fraction": 0.35503992015968067
+        }
+      },
+      "greedy": [
+        {
+          "bin": 1,
+          "added_voxels": 3549,
+          "added_fraction": 0.44273952095808383,
+          "cumulative_fraction": 0.44273952095808383
+        },
+        {
+          "bin": 3,
+          "added_voxels": 281,
+          "added_fraction": 0.03505489021956088,
+          "cumulative_fraction": 0.4777944111776447
+        },
+        {
+          "bin": 5,
+          "added_voxels": 202,
+          "added_fraction": 0.025199600798403193,
+          "cumulative_fraction": 0.5029940119760479
+        },
+        {
+          "bin": 7,
+          "added_voxels": 38,
+          "added_fraction": 0.004740518962075849,
+          "cumulative_fraction": 0.5077345309381237
+        },
+        {
+          "bin": 0,
+          "added_voxels": 1059,
+          "added_fraction": 0.13211077844311378,
+          "cumulative_fraction": 0.6398453093812375
+        },
+        {
+          "bin": 4,
+          "added_voxels": 523,
+          "added_fraction": 0.06524451097804392,
+          "cumulative_fraction": 0.7050898203592815
+        },
+        {
+          "bin": 2,
+          "added_voxels": 58,
+          "added_fraction": 0.007235528942115769,
+          "cumulative_fraction": 0.7123253493013972
+        },
+        {
+          "bin": 6,
+          "added_voxels": 2,
+          "added_fraction": 0.000249500998003992,
+          "cumulative_fraction": 0.7125748502994012
+        }
+      ]
+    },
+    "phase_wise_marginal_gain_hidden": {
+      "n_region_voxels": 520,
+      "n_active_bins": 8,
+      "union_fraction": 0.49615384615384617,
+      "leave_one_out": {
+        "0": {
+          "unique_voxels": 0,
+          "unique_fraction": 0.0,
+          "bin_voxels": 48,
+          "bin_fraction": 0.09230769230769231
+        },
+        "1": {
+          "unique_voxels": 6,
+          "unique_fraction": 0.011538461538461539,
+          "bin_voxels": 192,
+          "bin_fraction": 0.36923076923076925
+        },
+        "2": {
+          "unique_voxels": 0,
+          "unique_fraction": 0.0,
+          "bin_voxels": 48,
+          "bin_fraction": 0.09230769230769231
+        },
+        "3": {
+          "unique_voxels": 3,
+          "unique_fraction": 0.0057692307692307696,
+          "bin_voxels": 184,
+          "bin_fraction": 0.35384615384615387
+        },
+        "4": {
+          "unique_voxels": 2,
+          "unique_fraction": 0.0038461538461538464,
+          "bin_voxels": 38,
+          "bin_fraction": 0.07307692307692308
+        },
+        "5": {
+          "unique_voxels": 4,
+          "unique_fraction": 0.007692307692307693,
+          "bin_voxels": 209,
+          "bin_fraction": 0.40192307692307694
+        },
+        "6": {
+          "unique_voxels": 0,
+          "unique_fraction": 0.0,
+          "bin_voxels": 23,
+          "bin_fraction": 0.04423076923076923
+        },
+        "7": {
+          "unique_voxels": 0,
+          "unique_fraction": 0.0,
+          "bin_voxels": 203,
+          "bin_fraction": 0.3903846153846154
+        }
+      },
+      "greedy": [
+        {
+          "bin": 5,
+          "added_voxels": 209,
+          "added_fraction": 0.40192307692307694,
+          "cumulative_fraction": 0.40192307692307694
+        },
+        {
+          "bin": 7,
+          "added_voxels": 8,
+          "added_fraction": 0.015384615384615385,
+          "cumulative_fraction": 0.4173076923076923
+        },
+        {
+          "bin": 1,
+          "added_voxels": 7,
+          "added_fraction": 0.013461538461538462,
+          "cumulative_fraction": 0.4307692307692308
+        },
+        {
+          "bin": 3,
+          "added_voxels": 3,
+          "added_fraction": 0.0057692307692307696,
+          "cumulative_fraction": 0.43653846153846154
+        },
+        {
+          "bin": 0,
+          "added_voxels": 21,
+          "added_fraction": 0.04038461538461539,
+          "cumulative_fraction": 0.47692307692307695
+        },
+        {
+          "bin": 2,
+          "added_voxels": 8,
+          "added_fraction": 0.015384615384615385,
+          "cumulative_fraction": 0.49230769230769234
+        },
+        {
+          "bin": 4,
+          "added_voxels": 2,
+          "added_fraction": 0.0038461538461538464,
+          "cumulative_fraction": 0.49615384615384617
+        },
+        {
+          "bin": 6,
+          "added_voxels": 0,
+          "added_fraction": 0.0,
+          "cumulative_fraction": 0.49615384615384617
+        }
+      ]
+    }
+  },
+  "phase_estimator_validation": {
+    "fs_hz": 200.0,
+    "duration_s": 8.0,
+    "gait_freq_hz": 1.6,
+    "phase_rmse_rad": 0.22509752950828482,
+    "phase_rmse_deg": 12.897138419646229
+  }
+}

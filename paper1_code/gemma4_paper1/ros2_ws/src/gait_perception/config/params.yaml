@@ -1,0 +1,61 @@
+# Shared parameters for the gait_perception pipeline.
+# The ROI / voxel_size MUST match across visibility_field_node and metrics_node so
+# their grids align. Topic names are the canonical contract (prompt s3); the same
+# graph runs against Isaac, a recorded bag, or the real Go2.
+
+/**:
+  ros__parameters:
+    use_sim_time: false   # set true when replaying Isaac / bags with a /clock
+
+high_state_adapter:
+  ros__parameters:
+    high_state_topic: "/high_state"
+    high_state_type: "unitree_go/msg/LowState"
+    imu_topic: "/imu/data"
+    joint_states_topic: "/joint_states"
+    imu_frame: "imu_link"
+    n_joints: 12
+
+deskew_node:
+  ros__parameters:
+    input_cloud_topic: "/utlidar/cloud_points"
+    imu_topic: "/imu/data"
+    odom_topic: "/odom"
+    output_topic: "/perception/deskewed"
+    fixed_frame: "odom"
+    point_time_field: "t"     # per-point time field if the driver provides one
+    default_sweep_s: 0.1      # fallback sweep duration when no per-point stamps
+    buffer_s: 1.0
+
+gait_phase_node:
+  ros__parameters:
+    imu_topic: "/imu/data"
+    phase_topic: "/gait/phase"
+    bin_topic: "/gait/phase_bin"
+    signal_source: "pitch"    # 'pitch' | 'accel_z'
+    buffer_s: 2.0
+    n_bins: 8
+    min_samples: 32
+    publish_rate_hz: 50.0
+
+visibility_field_node:
+  ros__parameters:
+    deskewed_topic: "/perception/deskewed"
+    phase_topic: "/gait/phase"
+    observed_topic: "/visibility/observed"
+    frame: "odom"
+    roi_min: [0.0, -0.6, 0.20]
+    roi_max: [1.40, 0.60, 0.55]
+    voxel_size: 0.03
+    n_phase_bins: 8
+    publish_period_s: 1.0
+    json_dump_path: "/tmp/visibility_field.json"
+
+metrics_node:
+  ros__parameters:
+    ground_truth_topic: "/shelf_ground_truth"
+    observed_topic: "/visibility/observed"
+    roi_min: [0.0, -0.6, 0.20]
+    roi_max: [1.40, 0.60, 0.55]
+    voxel_size: 0.03
+    log_period_s: 2.0

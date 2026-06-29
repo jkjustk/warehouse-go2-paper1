@@ -1,0 +1,300 @@
+{
+  "lines": [
+    {
+      "n_lines": 64,
+      "pattern": "uniform",
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.4838,
+          "deep": 0.3099056603773585,
+          "hidden": 0.6477272727272727
+        },
+        "slide": {
+          "cavity": 0.89185,
+          "deep": 0.8742924528301886,
+          "hidden": 0.7727272727272727
+        },
+        "smoothed": {
+          "cavity": 0.8789,
+          "deep": 0.8471698113207548,
+          "hidden": 0.7727272727272727
+        },
+        "trot": {
+          "cavity": 0.89655,
+          "deep": 0.8727594339622642,
+          "hidden": 0.7727272727272727
+        }
+      },
+      "slide_margin": {
+        "cavity": 0.0046999999999999265,
+        "deep": -0.0015330188679244516,
+        "hidden": 0.0
+      },
+      "smoothed_delta": {
+        "cavity": 0.017649999999999944,
+        "deep": 0.025589622641509435,
+        "hidden": 0.0
+      }
+    },
+    {
+      "n_lines": 32,
+      "pattern": "uniform",
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.4268,
+          "deep": 0.2016509433962264,
+          "hidden": 0.5
+        },
+        "slide": {
+          "cavity": 0.8841,
+          "deep": 0.8597877358490567,
+          "hidden": 0.7727272727272727
+        },
+        "smoothed": {
+          "cavity": 0.8005,
+          "deep": 0.6775943396226415,
+          "hidden": 0.6742424242424242
+        },
+        "trot": {
+          "cavity": 0.8906,
+          "deep": 0.8612028301886793,
+          "hidden": 0.7727272727272727
+        }
+      },
+      "slide_margin": {
+        "cavity": 0.00649999999999995,
+        "deep": 0.0014150943396226134,
+        "hidden": 0.0
+      },
+      "smoothed_delta": {
+        "cavity": 0.09009999999999996,
+        "deep": 0.18360849056603779,
+        "hidden": 0.09848484848484851
+      }
+    },
+    {
+      "n_lines": 16,
+      "pattern": "uniform",
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.27055,
+          "deep": 0.13455188679245284,
+          "hidden": 0.26515151515151514
+        },
+        "slide": {
+          "cavity": 0.77125,
+          "deep": 0.684433962264151,
+          "hidden": 0.6723484848484849
+        },
+        "smoothed": {
+          "cavity": 0.538,
+          "deep": 0.3955188679245283,
+          "hidden": 0.375
+        },
+        "trot": {
+          "cavity": 0.8624,
+          "deep": 0.8308962264150943,
+          "hidden": 0.7727272727272727
+        }
+      },
+      "slide_margin": {
+        "cavity": 0.09115000000000006,
+        "deep": 0.14646226415094332,
+        "hidden": 0.10037878787878785
+      },
+      "smoothed_delta": {
+        "cavity": 0.3244,
+        "deep": 0.435377358490566,
+        "hidden": 0.3977272727272727
+      }
+    },
+    {
+      "n_lines": 8,
+      "pattern": "uniform",
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.12615,
+          "deep": 0.06462264150943396,
+          "hidden": 0.11363636363636363
+        },
+        "slide": {
+          "cavity": 0.58965,
+          "deep": 0.42535377358490567,
+          "hidden": 0.4734848484848485
+        },
+        "smoothed": {
+          "cavity": 0.27715,
+          "deep": 0.18903301886792453,
+          "hidden": 0.12878787878787878
+        },
+        "trot": {
+          "cavity": 0.7394,
+          "deep": 0.6304245283018868,
+          "hidden": 0.7045454545454546
+        }
+      },
+      "slide_margin": {
+        "cavity": 0.14974999999999994,
+        "deep": 0.2050707547169811,
+        "hidden": 0.23106060606060608
+      },
+      "smoothed_delta": {
+        "cavity": 0.46224999999999994,
+        "deep": 0.4413915094339622,
+        "hidden": 0.5757575757575758
+      }
+    },
+    {
+      "n_lines": 4,
+      "pattern": "uniform",
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.0602,
+          "deep": 0.013207547169811321,
+          "hidden": 0.03787878787878788
+        },
+        "slide": {
+          "cavity": 0.2677,
+          "deep": 0.09575471698113208,
+          "hidden": 0.12121212121212122
+        },
+        "smoothed": {
+          "cavity": 0.1307,
+          "deep": 0.05165094339622642,
+          "hidden": 0.045454545454545456
+        },
+        "trot": {
+          "cavity": 0.5239,
+          "deep": 0.3347877358490566,
+          "hidden": 0.375
+        }
+      },
+      "slide_margin": {
+        "cavity": 0.25620000000000004,
+        "deep": 0.2390330188679245,
+        "hidden": 0.2537878787878788
+      },
+      "smoothed_delta": {
+        "cavity": 0.3932,
+        "deep": 0.2831367924528302,
+        "hidden": 0.32954545454545453
+      }
+    }
+  ],
+  "pattern": [
+    {
+      "n_lines": 8,
+      "pattern": "uniform",
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.12615,
+          "deep": 0.06462264150943396,
+          "hidden": 0.11363636363636363
+        },
+        "slide": {
+          "cavity": 0.58965,
+          "deep": 0.42535377358490567,
+          "hidden": 0.4734848484848485
+        },
+        "smoothed": {
+          "cavity": 0.27715,
+          "deep": 0.18903301886792453,
+          "hidden": 0.12878787878787878
+        },
+        "trot": {
+          "cavity": 0.7394,
+          "deep": 0.6304245283018868,
+          "hidden": 0.7045454545454546
+        }
+      },
+      "slide_margin": {
+        "cavity": 0.14974999999999994,
+        "deep": 0.2050707547169811,
+        "hidden": 0.23106060606060608
+      },
+      "smoothed_delta": {
+        "cavity": 0.46224999999999994,
+        "deep": 0.4413915094339622,
+        "hidden": 0.5757575757575758
+      }
+    },
+    {
+      "n_lines": 8,
+      "pattern": "nonrepetitive",
+      "label_counts": {
+        "cavity": 20000,
+        "deep": 8480,
+        "hidden": 528
+      },
+      "coverage": {
+        "static": {
+          "cavity": 0.11845,
+          "deep": 0.04764150943396227,
+          "hidden": 0.15151515151515152
+        },
+        "slide": {
+          "cavity": 0.791,
+          "deep": 0.7202830188679246,
+          "hidden": 0.7518939393939394
+        },
+        "smoothed": {
+          "cavity": 0.79135,
+          "deep": 0.725,
+          "hidden": 0.759469696969697
+        },
+        "trot": {
+          "cavity": 0.80735,
+          "deep": 0.7456367924528302,
+          "hidden": 0.759469696969697
+        }
+      },
+      "slide_margin": {
+        "cavity": 0.016349999999999976,
+        "deep": 0.025353773584905648,
+        "hidden": 0.007575757575757569
+      },
+      "smoothed_delta": {
+        "cavity": 0.016000000000000014,
+        "deep": 0.020636792452830233,
+        "hidden": 0.0
+      }
+    }
+  ],
+  "config": {
+    "voxel_size": 0.03,
+    "v_fov_deg": 40.0,
+    "h_fov_deg": 90.0,
+    "h_res_deg": 1.0,
+    "max_range": 3.0
+  }
+}
